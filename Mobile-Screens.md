@@ -1,0 +1,1 @@
+Mobile Screen Flow Chart: the chart below depicts the process flow in the mobile app with all of the screens and navigating between them:
