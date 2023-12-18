@@ -46,3 +46,12 @@
                       or individual items that have been rejected on the item details screen during the delivery.
                       * **Delivery Note Signature** enables the driver (operator) to capture the receiver's name and contact details, their signature as 
                         well as allowing the receiver to accept the disclaimer.
+                *  **Delivery Container for Delivery note** displays all the trolleys for a selected delivery note
+                   * **Delivery Container Details** additional fields and information about a selected trolley.
+                   * **Items for Delivery Container** displays a list of items in a selected Delivery Container
+                     * **Delivery Container Item Details** additional fields and information about a selected trolley item as well as allowing the driver 
+                       (operator) to edit the delivered quantity for an item, a reason code for any quantity discrepancy as well as ability to take a 
+                       picture of a damaged item for example.
+                      *  **Delivery Item Picture** enables the driver (operator) to take a picture of a damaged item.
+                      *  **Delivery Item Confirm Discrepancy** if the driver (operator) entered a delivered quantity different than the expected 
+                         quantity, the driver is taken to this screen to confirm this discrepancy.
