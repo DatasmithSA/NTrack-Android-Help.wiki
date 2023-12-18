@@ -1,0 +1,1 @@
+This screen enables the driver to see where they are currently located on the map, browse nearby locations and view current traffic conditions
