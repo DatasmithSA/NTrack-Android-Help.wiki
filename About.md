@@ -15,7 +15,9 @@ The Store Delivery mobile app is used by delivery drivers when delivering stock 
 * EPOD (Electronic Proof of Delivery) document is emailed upon signature capture.
 
 
+
 **Process Flow:** the diagram below depicts the basic summarised Store Delivery process.
+
 
 **Mobile Screens:** below is a description of each screen.
 
