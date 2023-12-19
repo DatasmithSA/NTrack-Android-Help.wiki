@@ -21,8 +21,14 @@ This is the initial screen that the user is presented with. Depending on whether
 
   * **Logged In:** if an operator (driver) is logged in, the following menu items are available:
 
-        *  **Delivery:** begins the delivery process by opening the Trips for Operator screen which downloads and displays all the Trip headers that are 
-            assigned to the operator.
+           *    Delivery: begins the delivery process by opening the Trips for Operator screen which downloads and displays all the Trip headers that 
+                are assigned to the operator.
+
+
+
+
+
+      
         *  **Map:** opens the map screen which enables the driver to see where they are currently located on the map, browse nearby locations and view 
            current traffic conditions.
         *  **Operator Profile:** opens a screen showing information about the currently logged in operator and the permissions they have been assigned.
