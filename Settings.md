@@ -39,7 +39,3 @@ The following settings are available on this screen:
    * **Navigation Site is start or Route:** whether or not the navigation system must always use the site (warehouse) as the start of the route when 
      calculating the route. Setting this setting to No (disabling it) will tell the navigation system to use the current location as the start of the 
      route when calculating the route. The site (warehouse) will however always be used as the end of the route regardless of the value of this setting
-   * **Geo-fence Radius:** the radius in meters of geo-fences around a store stopover. When using the turn-by-turn navigation, the stopover reached event 
-     is fired as soon as the device enters this geo-fence. For example, if this radius is set to 50m, the stopover reached event is fired as soon as the 
-     device (and therefore driver) is within 50 meters of the stopover (store). The greater the radius the lower the accuracy will be in determining if 
-     the driver has reached the stopover and also the lower the accuracy of the turn-by-turn navigation in general.  
