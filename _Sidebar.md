@@ -17,7 +17,7 @@
   - [Stores for Trip](Stores-for-Trip)
     - [Store Details](Store-Details)
   - [Map for Trip](Map-for-Trip)
-  - [Delivery Note for Stop](Delivery-Note-for-Stop)
+  - [Delivery Notes for Stop](Delivery-Notes-for-Stop)
     - [Delivery Note Details](Delivery-Note-Details)
   - [Delivery Container for Delivery Note](Delivery-Container-for-Delivery-Note)
     - [Delivery Container Details](Delivery-Container-Details)
