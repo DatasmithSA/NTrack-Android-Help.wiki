@@ -21,7 +21,7 @@
     - [Delivery Note Details](Delivery-Note-Details)
   - [Delivery Container for Delivery Note](Delivery-Container-for-Delivery-Note)
     - [Delivery Container Details](Delivery-Container-Details)
- - [Items for Delivery Container](Items-for-Delivery-Container)
+  - [Items for Delivery Container](Items-for-Delivery-Container)
     - [Item Details](Item-Details)
     - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
     - [Item Picture](Item-Picture)
