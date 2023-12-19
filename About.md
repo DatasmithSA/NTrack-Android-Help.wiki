@@ -1,6 +1,6 @@
 
 
-The NTrack1 mobile app is used by delivery drivers when delivering stock to stores. It enables drivers to view stores to be delivered to, provides turn-by-turn navigation to those stores and enables drivers to view invoices (delivery notes) and record item quantities that were delivered. Additional information can also be captured, such as the receiver's details, their signature as well as pictures of items.
+The NTrack mobile app is used by delivery drivers when delivering stock to stores. It enables drivers to view stores to be delivered to, provides turn-by-turn navigation to those stores and enables drivers to view invoices (delivery notes) and record item quantities that were delivered. Additional information can also be captured, such as the receiver's details, their signature as well as pictures of items.
 
 **Features of the Store Delivery Mobile App:**
 
