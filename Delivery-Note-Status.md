@@ -4,7 +4,7 @@ Once all items on all delivery containers for a delivery note have been marked a
 
 The Delivery Note Status screen is the first step in this process of finalizing the delivery note.
 
-*  ** Supplied Crew Size:** the size of the crew (number of people) supplied by the customer at the store to help with loading and offloading equipment. 
+*  **Supplied Crew Size:** the size of the crew (number of people) supplied by the customer at the store to help with loading and offloading equipment. 
    This text field is blank when the screen opens and the user (driver) must select a number between 0 and 4.
 *  **Status:** the operator is required to indicate whether the receiver is accepting, rejecting or partially accepting all of the items of the items on 
     the delivery note. The following radio button options are available:
