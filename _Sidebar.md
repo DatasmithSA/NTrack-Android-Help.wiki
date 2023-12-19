@@ -8,3 +8,4 @@
   - [Operator Login](Operator-Login)
   - [Map](Map)
   - [Operator Profile](Operator-Profile)
+  -[Settings](Settings)
