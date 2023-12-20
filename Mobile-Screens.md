@@ -5,14 +5,7 @@
 
 **Mobile Screens:** below is a description of each screen.
 
-   * **Global Buttons:** at the top of every screen there is Phone Call and Help buttons:
-
-     *  **Phone Call:** clicking this button will open the Site Phone Call screen allow the operator to start a phone call between the device and the 
-         Site  (warehouse). N.B. In order for this button to be visible:
-        * The operator must be logged in.
-        * The operator must be linked to a site.
-        * The site must have a phone number set on the server.
-        * The device (based on the serial number) must have a phone number set on the server.
+   * **Global Buttons:** at the top of every screen there is Help button:
 
      * **Help:** clicking this help (question mark) button will open the help browser screen that loads one of the relevant web pages from this online 
        documentation.
@@ -32,24 +25,24 @@
        *  **Trips for Operator** viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in 
           operator.
           * **Trip Details** additional fields and information about a selected trip.
-          * **Stops for Trip** displays all the stores for the currently started (downloaded) trip
+          * **Stops for Trip** displays all the stops for the currently started (downloaded) trip
             * **Stop Details** additional fields and information about a selected store.
             * **Map** for Trip a map showing the stores for the trip plotted on the map, as well providing turn-by-turn navigation to drive to each 
               store.        
-              * **Delivery Notes** for Store displays all the invoices for selected store.
-                * **Delivery Note Details** additional fields and information about a selected invoice.
-                * **Delivery Note Status** allows the driver (operator) to set the final status of an invoice e.g. Accepted, Rejected, Partially 
+              * **Delivery Notes** for Store displays all the delivery notes for selected stop.
+                * **Delivery Note Details** additional fields and information about a selected delivery note.
+                * **Delivery Note Status** allows the driver (operator) to set the final status of a delivery note e.g. Accepted, Rejected, Partially 
                   Accepted.
-                  * **Delivery Note Missing Items** displays a list of all the items on an invoice that are missing based on the delivered quantities 
+                  * **Delivery Note Missing Items** displays a list of all the items on a delivery note that are missing based on the delivered quantities 
                     that have been set for those items on the item details screen during the delivery.
-                   *  **Delivery Note Rejected Items** displays a list of all the items on an on invoice that have been rejected due to a QIP rejection 
+                   *  **Delivery Note Rejected Items** displays a list of all the items on a delivery note that have been rejected due to a QIP rejection 
                       or individual items that have been rejected on the item details screen during the delivery.
                       * **Delivery Note Signature** enables the driver (operator) to capture the receiver's name and contact details, their signature as 
                         well as allowing the receiver to accept the disclaimer.
-                *  **Delivery Container for Delivery note** displays all the trolleys for a selected delivery note
-                   * **Delivery Container Details** additional fields and information about a selected trolley.
+                *  **Delivery Container for Delivery note** displays all the delivery containers for a selected delivery note
+                   * **Delivery Container Details** additional fields and information about a selected delivery container.
                    * **Items for Delivery Container** displays a list of items in a selected Delivery Container
-                     * **Delivery Container Item Details** additional fields and information about a selected trolley item as well as allowing the driver 
+                     * **Delivery Container Item Details** additional fields and information about a selected delivery container item as well as allowing the driver 
                        (operator) to edit the delivered quantity for an item, a reason code for any quantity discrepancy as well as ability to take a 
                        picture of a damaged item for example.
                       *  **Delivery Item Picture** enables the driver (operator) to take a picture of a damaged item.
