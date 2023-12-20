@@ -8,7 +8,7 @@ This screen provides a map showing the device's current position, the site (ware
 
 
 
-**Store Selection:** a store can be selected by their selecting it from the drop-down list or by clicking the store's waypoint marker on the map. This will open a pop-up with the store's details and a Deliver button allowing the operator (driver) to start the delivery at the selected store. The map will also automatically zoom into the map tab the store's waypoint marker.
+**Stop Selection:** a stop can be selected by their selecting it from the drop-down list or by clicking the store's waypoint marker on the map. This will open a pop-up with the store's details and a Deliver button allowing the operator (driver) to start the delivery at the selected store. The map will also automatically zoom into the map tab the stop's waypoint marker.
 
 
 
@@ -23,5 +23,5 @@ This screen provides a map showing the device's current position, the site (ware
  *  **Voice directed turn-by-turn navigation** while driving the navigator provides turn-by-turn instructions via TTS (Text-To-Speech) voice prompts.
 
 
-Upon entering the geo-fence of the store stopover, the navigation will automatically pause and bring up the store's pop-up allowing the operator (driver) to begin the delivery for there store by clicking the Deliver button which will go on to opening the Invoices for Store screen.
+Upon entering the geo-fence of the stop stopover, the navigation will automatically pause and bring up the store's pop-up allowing the operator (driver) to begin the delivery for their stop by clicking the Deliver button which will go on to opening the Delivery Note for Stop screen.
 
