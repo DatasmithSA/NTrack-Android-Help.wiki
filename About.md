@@ -1,12 +1,12 @@
 
 
-The NTrack mobile app is used by delivery drivers when delivering stock to stores. It enables drivers to view stores to be delivered to, provides turn-by-turn navigation to those stores and enables drivers to view invoices (delivery notes) and record item quantities that were delivered. Additional information can also be captured, such as the receiver's details, their signature as well as pictures of items.
+The NTrack mobile app is used by delivery drivers when delivering stock to stores. It enables drivers to view stores to be delivered to, provides turn-by-turn navigation to those stops and enables drivers to view delivery notes and record item quantities that were delivered. Additional information can also be captured, such as the receiver's details, their signature as well as pictures of items.
 
-**Features of the Store Delivery Mobile App:**
+**Features of the NTrack Mobile App:**
 
-* Downloading, uploading and managing trip data assigned to a driver i.e. stores, invoices, trolleys, items.
-* Turn-by-turn navigation to each delivery stopover (store) as well as location tracking.
-* Trolleys can be scanned during delivery to view items in each trolley.
+* Downloading, uploading and managing trip data assigned to a driver i.e. stops, delivery notes, delivery container, items.
+* Turn-by-turn navigation to each delivery stopover (stop) as well as location tracking.
+* Delivery Containers can be scanned during delivery to view items in each delivery container.
 * Allows drivers to record the delivered quantities for each item to be delivered, as well as record discrepancies.
 * Pictures can be taken of damaged items.
 * Receiver's signature and details can be captured after the delivery has been completed.
@@ -14,7 +14,7 @@ The NTrack mobile app is used by delivery drivers when delivering stock to store
 
 
 
-**Process Flow:** the diagram below depicts the basic summarised Store Delivery process.
+**Process Flow:** the diagram below depicts the basic summarised NTrack process.
 
 
 **Mobile Screens:** below is a description of each screen.
@@ -29,22 +29,22 @@ The NTrack mobile app is used by delivery drivers when delivering stock to store
      role is required to enter their credentials in order for the application to continue to the required step e.g. accessing the application settings.
    * **Trips** **for Operator** viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in operator.
      * **Trip Details** additional fields and information about a selected trip.
-     * **Stores for Trip** displays all the stores for the currently started (downloaded) trip.
-       * **Store Details** additional fields and information about a selected store.
-       * **Map for Trip** a map showing the stores for the trip plotted on the map, as well providing turn-by-turn navigation to drive to each store.
-         * **Delivery notes for Stop** displays all the invoices for selected store
-           * **Delivery note Details** additional fields and information about a selected invoice.
-           * **Delivery note Status** allows the driver (operator) to set the final status of an invoice e.g. Accepted, Rejected, Partially Accepted.
-             *  **Delivery Note Missing Items** displays a list of all the items on an invoice that are missing based on the delivered quantities that         
+     * **Stops for Trip** displays all the stops for the currently started (downloaded) trip.
+       * **Stop Details** additional fields and information about a selected stop.
+       * **Map for Trip** a map showing the stops for the trip plotted on the map, as well providing turn-by-turn navigation to drive to each store.
+         * **Delivery notes for Stop** displays all the delivery notes for selected stop
+           * **Delivery note Details** additional fields and information about a selected delivery note.
+           * **Delivery note Status** allows the driver (operator) to set the final status of a delivery note e.g. Accepted, Rejected, Partially Accepted.
+             *  **Delivery Note Missing Items** displays a list of all the items on a delivery note that are missing based on the delivered quantities that         
                   have been set for those items on the item details screen during the delivery.
-                   *  **Delivery Note Rejected Items** displays a list of all the items on an on invoice that have been rejected due to a QIP rejection 
+                   *  **Delivery Note Rejected Items** displays a list of all the items on an on delivery note that have been rejected due to a QIP rejection 
                       or individual items that have been rejected on the item details screen during the delivery.
                         * **Delivery Note Signature** enables the driver (operator) to capture the receiver's name and contact details, their signature 
                           as well as allowing the receiver to accept the disclaimer.
-         * **Delivery Container for Delivery Note** displays all the trolleys for a selected invoice.
-           * **Delivery Container Details** additional fields and information about a selected trolley.
-         * **Items for Delivery Container** displays a list of items in a selected trolley.
-              * **Delivery Container Item Details** additional fields and information about a selected trolley item as well as allowing the driver 
+         * **Delivery Container for Delivery Note** displays all the delivery containers for a selected delivery note.
+           * **Delivery Container Details** additional fields and information about a selected delivery container.
+         * **Items for Delivery Container** displays a list of items in a selected delivery container.
+              * **Delivery Container Item Details** additional fields and information about a selected delivery container item as well as allowing the driver 
                 (operator) to edit the delivered quantity for an item, a reason code for any quantity discrepancy as well as ability to take a picture of 
                  a damaged item for example.
                  * **Delivery Container Item Picture** enables the driver (operator) to take a picture of a damaged item.
