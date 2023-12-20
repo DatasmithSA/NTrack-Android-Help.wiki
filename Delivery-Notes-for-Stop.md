@@ -5,7 +5,7 @@ This screen allows for viewing Delivery Notes for a selected Stop. The screen is
 
 **Details:** pressing and holding a selected delivery note row in the list, will display a context menu allowing the operator to click "Details". This will open the Delivery Note details screen presenting additional information about the Delivery Note.
 
-**Delivery of Delivery Note:** the process of delivering the items for a given invoice begins by clicking an invoice row from the list. This will open the Delivery Container for Delivery Note screen showing all the delivery containers that exist on that Delivery Note.
+**Delivery of Delivery Note:** the process of delivering the items for a given delivery note begins by clicking a delivery note row from the list. This will open the Delivery Container for Delivery Note screen showing all the delivery containers that exist on that Delivery Note.
 
 **Signature:** clicking the Signature button next for a Delivery Note will open the final Signature capturing process i.e. capturing the equipment returns receiver details and their signature. N.B. the signature button and therefore signature process can only be started after all items on the delivery note have been flagged as delivered i.e. one cannot capture a signature before the delivery process has been completed.
 
