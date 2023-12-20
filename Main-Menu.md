@@ -6,7 +6,7 @@ This is the initial screen that the user is presented with. Depending on whether
    * **Logged out:** if no operator (driver) is logged in, the following menu items are available:
 
         * **Login:** clicking on this item opens the Operator Login screen allowing the driver to login with their operator username and password.  
-        * **Settings:** opens the Settings screen that allows for configuring the application. Authorization will be required ff there is no operator
+        * **Settings:** opens the Settings screen that allows for configuring the application. Authorization will be required there is no operator
           logged in or if the current operator does not have the required permissions. Authorization can be only granted by an operator with the 
           Supervisor role set on the server.
         * **Device Info:** opens the Device Info screen showing information about the device e.g. serial number, Android SDK version etc. Authorization 
@@ -15,8 +15,8 @@ This is the initial screen that the user is presented with. Depending on whether
        * **Database:** deletes the database on the device with all its data. This is equivalent of logging off an operator. Authorization will be
          required ff there is no operator logged in or if the current operator does not have the required permissions. Authorization can be only granted 
          by an operator with the Supervisor role set on the server.
-       * **About:** opens the about help page with information about the Store Delivery Mobile App.
-       * **Exit:** closes the Store Delivery Mobile App.
+       * **About:** opens the about help page with information about the NTrack Mobile App.
+       * **Exit:** closes the NTrack Mobile App.
 
 
    * **Logged In:** if an operator (driver) is logged in, the following menu items are available:
@@ -26,7 +26,7 @@ This is the initial screen that the user is presented with. Depending on whether
         *  **Map:** opens the map screen which enables the driver to see where they are currently located on the map, browse nearby locations and view 
            current traffic conditions.
         *  **Operator Profile:** opens a screen showing information about the currently logged in operator and the permissions they have been assigned.
-        *  **Settings:** opens the Settings screen that allows for configuring the application. Authorization will be required ff there is no operator 
+        *  **Settings:** opens the Settings screen that allows for configuring the application. Authorization will be required there is no operator 
            logged in or if the current operator does not have the required permissions. Authorization can be only granted by an operator with the 
            Supervisor role set on the server.
         *  **Device Info:** opens the Device Info screen showing information about the device e.g. serial number, Android SDK version etc. Authorization 
@@ -35,6 +35,6 @@ This is the initial screen that the user is presented with. Depending on whether
         *  **Delete Database:** deletes the database on the device with all its data. This is equivalent of logging off an operator. Authorization will 
            be required ff there is no operator logged in or if the current operator does not have the required permissions. Authorization can be only 
            granted by an operator with the Supervisor role set on the server.
-        *  **About:** opens the about help page with information about the Store Delivery Mobile App. 
-        *  **Exit:** closes the Store Delivery Mobile App.
+        *  **About:** opens the about help page with information about the NTrack Mobile App. 
+        *  **Exit:** closes the NTrack Mobile App.
 
