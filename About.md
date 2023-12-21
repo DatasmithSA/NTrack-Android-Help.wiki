@@ -37,8 +37,7 @@ The NTrack mobile app is used by delivery drivers when delivering stock to store
            * **Delivery note Status** allows the driver (operator) to set the final status of a delivery note e.g. Accepted, Rejected, Partially Accepted.
              *  **Delivery Note Missing Items** displays a list of all the items on a delivery note that are missing based on the delivered quantities that         
                   have been set for those items on the item details screen during the delivery.
-                   *  **Delivery Note Rejected Items** displays a list of all the items on an on delivery note that have been rejected due to a QIP rejection 
-                      or individual items that have been rejected on the item details screen during the delivery.
+                   *  **Delivery Note Rejected Items** displays a list of all the items on an on delivery note that have been rejected due to individual items that have been rejected on the item details screen during the delivery.
                         * **Delivery Note Signature** enables the driver (operator) to capture the receiver's name and contact details, their signature 
                           as well as allowing the receiver to accept the disclaimer.
          * **Delivery Container for Delivery Note** displays all the delivery containers for a selected delivery note.
