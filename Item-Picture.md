@@ -11,3 +11,6 @@ This screen is presented to the operator if they want to take a picture for a tr
 ![](Images/screens/25_Delivery_Items_Image.png)
 
 Once the picture has been captured the app will go back to this Item Picture screen showing the captured picture.
+
+
+![](Images/screens/25_2_Delivery_Items_Image_Taken.png)
