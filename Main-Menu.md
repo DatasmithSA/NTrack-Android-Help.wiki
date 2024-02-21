@@ -40,3 +40,4 @@ This is the initial screen that the user is presented with. Depending on whether
         *  **About:** opens the about help page with information about the NTrack Mobile App. 
         *  **Exit:** closes the NTrack Mobile App.
 
+![](images/screens/09-Main_Menu_Logged_In.png)
