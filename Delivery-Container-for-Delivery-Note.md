@@ -16,4 +16,4 @@ Delivery Containers for which the delivery has been completed will flagged as De
 
 N.B. once all delivery containers for an delivery note have been delivered (completed), the Complete button appears at the bottom of the screen. Clicking the Complete button will start the signature capture process i.e. capturing the equipments return, receiver details and their signature.
 
-![](Images/screens/20_1_Delivery_Containers_Delivered)
+![](Images/screens/20_1_Delivery_Containers_Delivered.png)
