@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 This screen is presented to the operator if they want to take a picture for a trolley item. For example if an item is damaged.
 
 * **Camera Icon:** an icon of a black camera is shown if no picture exists for the item. In order to start the camera to take a picture the black camera 
