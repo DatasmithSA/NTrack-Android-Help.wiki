@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen is presented to the operator if they don't have access to a certain feature. In such a case an operator with a Supervisor role is required to enter their credentials in order for the application to continue to the required step e.g. accessing the application settings.
 
@@ -6,3 +6,4 @@ This screen essentially functions the same as the Operator Login screen. The ope
 
 If successful, this screen will close and continue to the next screen which was initially required to be opened. An appropriate error message is shown if the if the operation was not successful e.g. if an invalid Operator Identifier and/or Password were entered or if the operator provided does not have the Supervisor role assigned which is required to authorize the operation.
 
+![](Images/screens/02_Operator_Authorization.png)
