@@ -19,7 +19,7 @@ This is the initial screen that the user is presented with. Depending on whether
        * **About:** opens the about help page with information about the NTrack Mobile App.
        * **Exit:** closes the NTrack Mobile App.
 
-![](images/screens/01_Main_Menu_Logged_Out.png)
+![](Images/screens/01_Main_Menu_Logged_Out.png)
 
    * **Logged In:** if an operator (driver) is logged in, the following menu items are available:
 
