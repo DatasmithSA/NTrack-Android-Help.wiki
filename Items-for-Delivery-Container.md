@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screens shows all the items for a delivery container. The screen is opened from the Delivery Containers for Delivery Note screen when clicking on a delivery container row. The list shows the item numbers as well as a description for each item. The last column on the right shows whether the item has been marked as delivered or not. There are several methods to mark items as delivered:
 
@@ -11,3 +11,5 @@ This screens shows all the items for a delivery container. The screen is opened 
     to the original Expected Quantity i.e. in order words the full quantity was delivered.
 *  **Details:** deliver different quantity: if there is any discrepancy between the Expected Quantity and the actual quantity being delivered, this can be 
     set by clicking the Details button which will open the Item Details screen allowing the operator to set the details of the item.
+
+![](Images/screens/23_Delivery_Items.png)
