@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen allows for viewing Delivery Notes for a selected Stop. The screen is opened from the Map for Trip screen when arriving at the Stop stopover or selecting a Stop and clicking Deliver. It is on this screen that the actual delivery process begins when the driver arrives at the stop.
 
@@ -15,5 +15,4 @@ Delivery Notes for which the delivery has been completed will flagged as Deliver
 
 N.B. once all delivery notes for a stop have been delivered (completed), the Complete button appears at the bottom of the screen. Clicking the Complete button will close this screen and go back to the previous Map for Trip screen allowing the operator to resume the turn-by-turn navigation.
 
-
-
+![](Images/screens/18_Delivery_Notes.png)
