@@ -1,3 +1,4 @@
+![](Images/logo_2.png)
 
 This screen allows the driver to capture their signature.
  *   **Driver Name:** the name of the driver. This field is automatically populated upon log in.
@@ -19,7 +20,8 @@ This screen allows the driver to capture their signature.
 
 The screenshot below shows the Delivery Note Signature screen after the operator has signed the delivery note.
 
-
+![](Images/screens/27_Operator_Signature.png)
 
 The screenshot below shows the Delivery Note Signature screen after clicking the Save button.
 
+![](Images/screens/27_Operator_Signature.png)
