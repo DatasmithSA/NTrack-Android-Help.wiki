@@ -1,4 +1,4 @@
-![](Images/logo.png)
+![](images/logo.png)
 
 This is the initial screen that the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options to the user, such logging and out, viewing and browsing a Map, viewing their own operator profile, device information, configuring settings and beginning the delivery process.
 
@@ -18,7 +18,8 @@ This is the initial screen that the user is presented with. Depending on whether
          by an operator with the Supervisor role set on the server.
        * **About:** opens the about help page with information about the NTrack Mobile App.
        * **Exit:** closes the NTrack Mobile App.
-![](Images/01-Main Menu - Logged Out.png)
+
+![](images/screens/01-Main_Menu-Logged_Out.png)
 
    * **Logged In:** if an operator (driver) is logged in, the following menu items are available:
 
@@ -39,3 +40,4 @@ This is the initial screen that the user is presented with. Depending on whether
         *  **About:** opens the about help page with information about the NTrack Mobile App. 
         *  **Exit:** closes the NTrack Mobile App.
 
+![](images/screens/09-Main_Menu_Logged_In.png)
