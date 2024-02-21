@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen allows the operator to capture the receiver's details and their signature, as well as allowing the receiver to accept the disclaimer. N.B. the disclaimer message is entered and managed on the website.
 
@@ -17,8 +17,13 @@ This screen allows the operator to capture the receiver's details and their sign
    *  **Save:** clicking the save button will save the receiver's details and signature to the invoice. N.B. no changes to the delivery note will be allowed 
         after the signature has been saved. The only way to make changes to a delivery note thereafter is to clear the signature which can only be done or 
         authorized by an operator with the supervisor role.
+
+![](Images/screens/29_Receiving_Manager_Signature.png)
+
    *  **Upload Delivery Note:** after saving the receiver's details and signature, the operator has the opportunity to upload the delivery notes to the server. Upon 
        uploading the delivery note, the server will generate and send an EPOD (Electronic Proof of Delivery) document to the store containing all of the 
        information captured related to the invoice, including the signature. If the operator does not click the Upload button, the delivery note will still be 
        when the next delivery note is uploaded i.e. when uploading the next delivery note, the app will upload all signature delivery notes that have not been uploaded 
        yet. As a fail-safe, all delivery notes are uploaded back to the server anyway when the operator stops the trip.
+
+![](Images/screens/30_Receiving_Manager_Signature_Uploading.png)
