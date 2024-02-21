@@ -1,4 +1,4 @@
-![](Images/logo.png)![](Images/logo-text.png)
+![](Images/logo.png) ![](Images/logo-text.png)
 
 This is the initial screen that the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options to the user, such logging and out, viewing and browsing a Map, viewing their own operator profile, device information, configuring settings and beginning the delivery process.
 
