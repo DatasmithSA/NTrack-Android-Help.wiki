@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen allows for viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in operator. The screen can be opened from the Main Menu by clicking the Delivery menu item.
 
