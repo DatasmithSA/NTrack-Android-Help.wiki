@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen allows for viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in operator. The screen can be opened from the Main Menu by clicking the Delivery menu item.
 
@@ -23,3 +23,5 @@ Once the trip has been downloaded, all other trips on the list will disappear an
 
 
 Once the trip has been uploaded to the server the available trips assigned to the operator will be refreshed allowing the driver to start another trip.
+
+![](Images/screens/12_Trips_Not_Started.png)

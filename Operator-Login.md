@@ -1,3 +1,5 @@
+![](Images/logo_2.png)
+
 This screen allows the operator (driver) to login using their operator credentials.
 
 Each Operator has a unique number by which they are identified. This number referred to as the Operator Identifier. The Operator Identifier and Password must be provided before clicking the Login button. Upon clicking the Login button, a call to the server is made to verify the credentials.

@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screen provides a map showing the device's current position, the site (warehouse) and all of the stores' locations as waypoints on the map. The store waypoints are shown as blue markers on the map. Green circles around the store waypoint markers indicate the geo-fences based on the configured Geo-fence radius set in the application settings e.g. 500m.
 
@@ -24,4 +24,6 @@ This screen provides a map showing the device's current position, the site (ware
 
 
 Upon entering the geo-fence of the stop stopover, the navigation will automatically pause and bring up the store's pop-up allowing the operator (driver) to begin the delivery for their stop by clicking the Deliver button which will go on to opening the Delivery Note for Stop screen.
+
+![](Images/screens/17_Trip_Map_Site.png)
 

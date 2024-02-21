@@ -1,5 +1,4 @@
-
-
+![](Images/logo_2.png)
 
 This screen allows for viewing and editing the application settings. A global Device Config exists on the server which is downloaded whenever an Operator successfully logs in. The Device Config from the server is used to create these settings available on this screen.
 
@@ -39,3 +38,6 @@ The following settings are available on this screen:
    * **Navigation Site is start or Route:** whether or not the navigation system must always use the site (warehouse) as the start of the route when 
      calculating the route. Setting this setting to No (disabling it) will tell the navigation system to use the current location as the start of the 
      route when calculating the route. The site (warehouse) will however always be used as the end of the route regardless of the value of this setting
+
+
+![](Images/screens/03_Settings.png)
