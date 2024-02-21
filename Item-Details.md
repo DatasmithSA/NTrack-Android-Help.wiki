@@ -1,4 +1,4 @@
-
+![](Images/logo_2.png)
 
 This screens allows the operator to view and edit the details of an item to indicate the actual delivered quantity of an item i.e. if the Delivered Quantity is not the Expected Quantity. This screen is opened from the Items for Delivery Container screen by clicking the Details button on an item in the list.
 
@@ -13,5 +13,8 @@ This screens allows the operator to view and edit the details of an item to indi
    match the app will simply go back to the Items for Trolley screen, otherwise it will go to the Item Discrepancy Confirmation screen where the operator 
    is required to confirm that there is a discrepancy.
 
+![](Images/screens/23_Delivery_Item_Details.png)
 
 The screenshot below shows the Reason Codes that can be selected for discrepancies. The reason codes that are available are managed on the server website. 
+
+![](Images/screens/24_Delivery_Item_Details_Reason.png)
