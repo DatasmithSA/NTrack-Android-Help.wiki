@@ -18,6 +18,7 @@ This is the initial screen that the user is presented with. Depending on whether
          by an operator with the Supervisor role set on the server.
        * **About:** opens the about help page with information about the NTrack Mobile App.
        * **Exit:** closes the NTrack Mobile App.
+
 ![](images/screens/01-Main_Menu-Logged_Out.png)
 
    * **Logged In:** if an operator (driver) is logged in, the following menu items are available:
