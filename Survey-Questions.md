@@ -1,0 +1,1 @@
+This screen allows requires the receiver to complete a questionnaire for a survey.
