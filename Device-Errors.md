@@ -1,4 +1,4 @@
-![](Images/nstock_logo.png)
+![](Images/logo_2.png)
 
 This screen enables viewing device errors that haven't been uploaded to the server yet.
 
