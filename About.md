@@ -50,4 +50,4 @@ The NTrack mobile app is used by delivery drivers when delivering stock to store
                  * **Delivery Container Item Confirm Discrepancy** if the driver (operator) entered a delivered quantity different than the expected 
                    quantity, the driver is taken to this screen to confirm this discrepancy.
 
-![](Images/screens/o7_about_app.png)
+![](Images/screens/07_About.png)
